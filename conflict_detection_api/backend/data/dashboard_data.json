@@ -1,0 +1,16 @@
+{
+  "project_info": {
+    "name": "Green Campus Tower",
+    "owner": "Project Owner",
+    "stage": "Design"
+  },
+  "sustainability": {
+    "target_rating": "LEED Gold",
+    "carbon_budget_tco2e": 2400
+  },
+  "progress": {
+    "overall_percent": 62,
+    "milestones_completed": 5,
+    "milestones_total": 8
+  }
+}

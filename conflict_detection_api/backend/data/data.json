@@ -1,0 +1,22 @@
+[
+  {
+    "id": "k1",
+    "title": "Cost-Sustainability Trade-off",
+    "content": "Lower upfront costs can conflict with high sustainability goals unless lifecycle savings are included."
+  },
+  {
+    "id": "k2",
+    "title": "Material Selection",
+    "content": "Sustainable materials may have higher procurement cost but reduce long-term maintenance."
+  },
+  {
+    "id": "k3",
+    "title": "Energy Efficiency Planning",
+    "content": "Energy-efficient systems typically increase initial capex while lowering operational expenses."
+  },
+  {
+    "id": "k4",
+    "title": "Stakeholder Prioritization",
+    "content": "Architecture decisions should rank requirements, constraints, and preferences before selecting alternatives."
+  }
+]
